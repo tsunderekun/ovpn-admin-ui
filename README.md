@@ -40,7 +40,7 @@ OpenVPN Admin UI — это веб-интерфейс для удобного у
 1.  Подключитесь к вашему серверу по SSH.
 2.  Загрузите скрипт `install_or_update.sh` на сервер (например, в домашнюю директорию `root`):
     ```bash
-    wget https://raw.githubusercontent.com/ВАШ_ПОЛЬЗОВАТЕЛЬ/ВАШ_РЕПОЗИТОРИЙ/main/install_or_update.sh
+    wget https://github.com/tsunderekun/ovpn-admin-ui/raw/refs/heads/main/install_or_update.sh
     # Или скопируйте файл вручную, если он у вас уже есть
     ```
 3.  Сделайте скрипт исполняемым:
